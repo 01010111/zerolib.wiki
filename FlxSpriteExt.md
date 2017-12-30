@@ -1,0 +1,7 @@
+- `get_anchor()`: Get the anchor of an object's hitbox (the center of the bottom edge)
+- `set_position()`: It's like setPosition() except now you can use a FlxPoint!
+- `set_anchor_position()`: It's like set_position() except when you are trying to place something on the floor!
+- `set_midpoint_position()`: It's like set_position() except when you are trying to place something's midpoint!
+- `make_and_center_hitbox()`: Creates a centered hitbox of given width and height on the sprite's graphic!
+- `make_anchored_hitbox()`: Creates an anchored hitbox of given width and height on the sprite's graphic!
+- `set_facing_flip_horizontal()`: Automatically sets the facing flips for a horizontal sprite!
