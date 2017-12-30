@@ -1,0 +1,4 @@
+- `get_anchor()`: Get the anchor of an object's hitbox (the center of the bottom edge)
+- `set_position()`: It's like setPosition() except now you can use a FlxPoint!
+- `set_anchor_position()`: It's like set_position() except when you are trying to place something on the floor!
+- `set_midpoint_position()`: It's like set_position() except when you are trying to place something's midpoint!
