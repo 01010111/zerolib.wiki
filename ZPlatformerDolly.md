@@ -1,3 +1,5 @@
+![](https://raw.githubusercontent.com/01010111/zerolib/storage/Mar-29-2018-17-58-40.gif)
+
 ZPlatformerDolly is a one-step camera configuration tool for 2D Platformers in HaxeFlixel. Normally, when creating a platformer in flixel, unless you wanted to create custom camera behavior, you would do the following:
 
 ```haxe
