@@ -66,7 +66,7 @@ For instance:
 
 `FloatExt.vector_from_angle()`
 
-returns a FlxPoint, even though it's in the FloatExt class.
+returns a Vector, even though it's in the FloatExt class.
 
 `FlxPointExt.vector_length()`
 
