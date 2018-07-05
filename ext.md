@@ -7,27 +7,5 @@
 		- 📄 [[ArrayExt]]
 		- 📄 [[FloatExt]]
 		- 📄 [[StringExt]]
-	- 📂 [[flxutil]]
-		- 📂 camera
-			- 📄 [[PlatformerDolly]]
-		- 📂 ecs
-			- 📄 [[Component]]
-			- 📄 [[Entity]]
-		- 📂 editors
-			- 📄 [[OgmoLoader]]
-		- 📂 input
-			- 📄 [[Controller]]
-			- 📄 [[PlayerController]]
-		- 📂 states
-			- 📂 sub
-				- 📄 [[FadeIn]]
-				- 📄 [[FadeOut]]
-				- 📄 [[SubState]]
-				- 📄 [[SwirlOut]]
-			- 📄 [[State]]
-		- 📂 ui
-			- 📄 [[ZBitmapText]]
-	- 📂 [[util]]
-		- 📄 [[IntPoint]]
-		- 📄 [[Range]]
-		- 📄 [[Vector]]
+	- 📁 [[flxutil]]
+	- 📁 [[util]]
