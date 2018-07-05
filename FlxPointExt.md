@@ -1,3 +1,5 @@
+This is an Extension! Learn about using Extensions [here](Extensions)!
+
 Get the length of a vector:
 
 ```haxe
