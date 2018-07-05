@@ -1,5 +1,5 @@
 - 📂 zero
-	- 📂 ext
+	- 📂 [[ext]]
 		- 📂 flx
 			- 📄 [[FlxObjectExt]]
 			- 📄 [[FlxPointExt]]
@@ -7,7 +7,7 @@
 		- 📄 [[ArrayExt]]
 		- 📄 [[FloatExt]]
 		- 📄 [[StringExt]]
-	- 📂 flxutil
+	- 📂 [[flxutil]]
 		- 📂 camera
 			- 📄 [[PlatformerDolly]]
 		- 📂 ecs
@@ -27,7 +27,7 @@
 			- 📄 [[State]]
 		- 📂 ui
 			- 📄 [[ZBitmapText]]
-	- 📂 util
+	- 📂 [[util]]
 		- 📄 [[IntPoint]]
 		- 📄 [[Range]]
 		- 📄 [[Vector]]
