@@ -1,12 +1,5 @@
 - 📂 [zero](Home)
-	- 📂 [[ext]]
-		- 📂 flx
-			- 📄 [[FlxObjectExt]]
-			- 📄 [[FlxPointExt]]
-			- 📄 [[FlxSpriteExt]]
-		- 📄 [[ArrayExt]]
-		- 📄 [[FloatExt]]
-		- 📄 [[StringExt]]
+	- 📁 [[ext]]
 	- 📂 [[flxutil]]
 		- 📂 camera
 			- 📄 [[PlatformerDolly]]
@@ -27,7 +20,4 @@
 			- 📄 [[State]]
 		- 📂 ui
 			- 📄 [[ZBitmapText]]
-	- 📂 [[util]]
-		- 📄 [[IntPoint]]
-		- 📄 [[Range]]
-		- 📄 [[Vector]]
+	- 📁 [[util]]
