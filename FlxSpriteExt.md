@@ -1,5 +1,7 @@
 ## Added functionality for FlxSprites
 
+This is an Extension! Learn about using Extensions [here](Extensions)!
+
 ### get_anchor():FlxPoint
 Returns a bottom center point of a FlxSprite
 
