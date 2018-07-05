@@ -1,4 +1,4 @@
-- 📂 zero
+- 📂 [zero](Home)
 	- 📂 [[ext]]
 		- 📂 flx
 			- 📄 [[FlxObjectExt]]
