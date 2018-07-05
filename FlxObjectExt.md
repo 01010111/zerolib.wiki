@@ -1,5 +1,7 @@
 ## Added functionality for FlxObjects
 
+This is an Extension! Learn about using Extensions [here](Extensions)!
+
 ### get_anchor():FlxPoint
 Returns a bottom center point of a FlxObject
 
