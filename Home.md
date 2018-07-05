@@ -1,35 +1,33 @@
-zero
-- ext  
-  - flx  
-    - [[FlxObjectExt]]  
-    - [[FlxPointExt]]  
-    - [[FlxSpriteExt]]  
-  - [[ArrayExt]]  
-  - [[FloatExt]]  
-  - [[StringExt]]  
-- flxutil
-  - camera
-    - [[ZPlatformerDolly]]
-  - controllers
-    - [[ZBaseController]]
-    - [[ZJoypad]]
-    - [[ZPlayerController]]
-  - editors
-    - [[ZOgmoLoader]]
-  - effects
-    - [[ZSpotLight]]
-  - particles
-    - [[ZParticle]]
-    - [[ZParticleGroup]]
-  - states
-    - sub
-      - [[FadeIn]]
-      - [[FadeOut]]
-      - [[ZSubState]]
-    - [[ZPlayState]]
-    - [[ZState]]
-  - ui
-    - [[ZBitmapText]]
-    - [[ZMenu]]
-- util  
-  - [[IntPoint]]
+📂 zero
+	- 📂 ext
+	- 📂 flx
+		- 📄 [[FlxObjectExt]]
+		- 📄 [[FlxPointExt]]
+		- 📄 [[FlxSpriteExt]]
+	- 📄 [[ArrayExt]]
+	- 📄 [[FloatExt]]
+	- 📄 [[StringExt]]
+- 📂 flxutil
+	- 📂 camera
+		- 📄 [[PlatformerDolly]]
+	- 📂 ecs
+		- 📄 [[Component]]
+		- 📄 [[Entity]]
+	- 📂 editors
+		- 📄 [[OgmoLoader]]
+	- 📂 input
+		- 📄 [[Controller]]
+		- 📄 [[PlayerController]]
+	- 📂 states
+		- 📂 sub
+			- 📄 [[FadeIn]]
+			- 📄 [[FadeOut]]
+			- 📄 [[SubState]]
+			- 📄 [[SwirlOut]]
+		- 📄 [[State]]
+	- 📂 ui
+		- 📄 [[ZBitmapText]]
+	- 📂 util
+		- 📄 [[IntPoint]]
+		- 📄 [[Range]]
+		- 📄 [[Vector]]
