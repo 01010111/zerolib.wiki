@@ -1,3 +1,5 @@
+This is an Extension! Learn about using Extensions [here](Extensions)!
+
 Convert radians to degrees:
 
 ```haxe
