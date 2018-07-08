@@ -11,6 +11,8 @@
 		- 📂 input
 			- 📄 [[Controller]]
 			- 📄 [[PlayerController]]
+		- 📂 sprites
+			- 📄 [[Checkerboard]]
 		- 📂 states
 			- 📂 sub
 				- 📄 [[FadeIn]]
