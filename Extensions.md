@@ -1,6 +1,6 @@
 ## Usage - Part 1 - The Basics:
 
-This library can be used in two ways:
+The `zero.ext` library can be used in two ways:
 
 ### 1) A collection of helpful functions
 
