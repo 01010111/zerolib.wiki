@@ -2,7 +2,7 @@
 
 This is an Extension! Learn about using Extensions [here](Extensions)!
 
-### Example:
+### Examples:
 
 ```haxe
 var object:FlxObject = new FlxObject(0, 0, 100, 100);
