@@ -6,3 +6,5 @@ Zerolib adds some ECS-like capabilities to FlxSprites. By extending the zero.flx
 The Component class is capable of a few cool things, setting a Component Object's x, y, angle, velocity, acceleration, drag, or scale, will automatically set it's parent Entity's transform.
 
 Components are updated once per frame by their parent Entity.
+
+See the [[Entity]] page for more info!
