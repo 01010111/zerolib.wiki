@@ -1,3 +1,5 @@
+## Added functionality for Floats!
+
 This is an Extension! Learn about using Extensions [here](Extensions)!
 
 ### Examples:
