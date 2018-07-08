@@ -20,7 +20,7 @@ value = FloatExt.clamp(value, 0, 10);
 
 ### 2) A collection of extensions!
 
-Haxe has a cool feature called Extensions. Learn more by clicking on that link, but in short, we can use the functions in these classes as if they were functions build in to the types we're working on!
+Haxe has a cool feature called [Extensions](https://haxe.org/manual/lf-static-extension.html). Learn more by clicking on that link, but in short, we can use the functions in these classes as if they were functions build in to the types we're working on!
 
 Step One: import? NO! We'll be *USING* these classes!
 
