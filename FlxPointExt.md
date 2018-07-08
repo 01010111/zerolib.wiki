@@ -2,37 +2,7 @@
 
 This is an Extension! Learn about using Extensions [here](Extensions)!
 
-### vector_length():Float
-returns the length of the input vector.
-
-### distance(p1:FlxPoint):Float
-returns the distance between two points.
-
-### vector_angle():Float
-returns the angle of the input vector.
-
-### get_angle_between(p1:FlxPoint):Float
-returns the angle between two points.
-
-### place_on_circumference(a:Float, r:Float):FlxPoint
-returns a point on the circumference of a circle.
-
-### get_point_between(p1:FlxPoint, n:Float)
-returns a point between two points.
-
-### place_on_tile_anchor(tile_width:Float, ?tile_height:Float):FlxPoint
-returns a point at the bottom-center of a tile of a given width and height.
-
-### place_on_tile_midpoint(tile_width:Float, ?tile_height:Float):FlxPoint
-returns a point at the bottom-center of a tile of a given width and height.
-
-### to_vector():Vector
-Returns a Vector from a FlxPoint
-
-### to_int_point(p:FlxPoint):IntPoint
-returns a new IntPoint with the same coordinates, translated to Ints
-
-## Examples:
+### Examples:
 
 Get the length of a vector:
 ```haxe
