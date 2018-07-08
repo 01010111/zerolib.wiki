@@ -4,7 +4,7 @@ From [Wikipedia](https://en.wikipedia.org/wiki/Entity%E2%80%93component%E2%80%93
 Zerolib adds some ECS-like capabilities to FlxSprites. By extending the zero.flxutil.ecs.Entity class, you are able to add components that can modify and extend that Entity.
 
 The Entity class has some unique things you should know:
-- [[Components]] - Components add behavior or functionality to an Entity
+- [[Component]]s - Components add behavior or functionality to an Entity
 - Tags - Entities have tags so they can be recalled by other Entities
 - Name - Every Entity should have a name
 
