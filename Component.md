@@ -7,4 +7,6 @@ The Component class is capable of a few cool things, setting a Component Object'
 
 Components are updated once per frame by their parent Entity.
 
+Each component class should have a unique name!
+
 See the [[Entity]] page for more info!
