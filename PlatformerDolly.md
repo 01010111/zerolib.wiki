@@ -64,3 +64,9 @@ add(dolly.get_debug_sprite());
 ```
 
 This sprite will show you exactly how your dolly is set up, and should clarify things immediately!
+
+Don't want the dolly to follow anything? Want to control it for yourself for a while? try:
+
+```haxe
+dolly.switch_target(null);
+```
