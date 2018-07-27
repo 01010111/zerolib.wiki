@@ -4,6 +4,19 @@ This is an Extension! Learn about using Extensions [here](Extensions)!
 
 ### Examples:
 
+Get the sign (-1, 0, 1) of a number
+
+```haxe
+-100.sign_of(); // -1
+```
+
+Get half or a quarter of a number
+
+```haxe
+100.half(); // 50
+100.quarter(); // 25
+```
+
 Convert radians to degrees:
 
 ```haxe
