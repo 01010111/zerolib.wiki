@@ -1,4 +1,4 @@
-A component that kills an entity after it plays an animation (perfect for animated particles!)
+A [[Component]] that kills an [[Entity]] after it plays an animation (perfect for animated particles!)
 
 ### Example:
 
