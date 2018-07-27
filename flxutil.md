@@ -31,4 +31,7 @@
 			- 📄 [[State]]
 		- 📂 ui
 			- 📄 [[ZBitmapText]]
+		- 📂 util
+			- 📄 [[GameLog]]
+			- 📄 [[GameSave]]
 	- 📁 [[util]]
