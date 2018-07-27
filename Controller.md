@@ -21,9 +21,9 @@ override public function create()
 }
 ```
 
-Check the controller's state with `get_pressed`, `get_just_pressed`, and `get_just_released`:
+Check the controller's state with `pressed`, `just_pressed`, and `just_released`:
 ```haxe
-if (controller.get_pressed(DPAD_LEFT)) velocity.x = -100;
-if (controller.get_pressed(DPAD_RIGHT)) velocity.x = 100;
-if (controller.get_just_pressed(FACE_A)) jump();
+if (controller.pressed(DPAD_LEFT)) velocity.x = -100;
+if (controller.pressed(DPAD_RIGHT)) velocity.x = 100;
+if (controller.just_pressed(FACE_A)) jump();
 ```
