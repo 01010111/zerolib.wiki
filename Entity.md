@@ -6,7 +6,6 @@ Zerolib adds some ECS-like capabilities to FlxSprites. By extending the zero.flx
 The Entity class has some unique things you should know:
 - [[Component]]s - Components add behavior or functionality to an Entity
 - Tags - Entities have tags so they can be recalled by other Entities
-- Name - Every Entity should have a name
 
 ### Examples:
 ```haxe
