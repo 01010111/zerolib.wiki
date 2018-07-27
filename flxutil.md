@@ -3,7 +3,7 @@
 	- 📂 [[flxutil]]
 		- 📂 camera
 			- 📄 [[PlatformerDolly]]
-		- 📂 [[ecs]]
+		- 📂 ecs
 			- 📂 components
 				- 📄 [[CallbackAfterTimer]] 
 				- 📄 [[KillAfterAnimation]] 
