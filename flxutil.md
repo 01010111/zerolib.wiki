@@ -3,7 +3,7 @@
 	- 📂 [[flxutil]]
 		- 📂 camera
 			- 📄 [[PlatformerDolly]]
-		- 📁 [[ecs]]
+		- 📁 [[ecs]] (Click for more)
 		- 📂 editors
 			- 📄 [[OgmoLoader]]
 			- 📄 [[ZomeLoader]]
