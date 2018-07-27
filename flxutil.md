@@ -21,6 +21,7 @@
 			- 📄 [[PlayerController]]
 		- 📂 sprites
 			- 📄 [[Checkerboard]]
+			- 📄 [[ParticleEmitter]]
 		- 📂 states
 			- 📂 sub
 				- 📄 [[FadeIn]]
