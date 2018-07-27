@@ -15,6 +15,7 @@
 			- 📄 [[Entity]]
 		- 📂 editors
 			- 📄 [[OgmoLoader]]
+			- 📄 [[ZomeLoader]]
 		- 📂 input
 			- 📄 [[Controller]]
 			- 📄 [[PlayerController]]
