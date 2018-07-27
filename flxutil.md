@@ -3,7 +3,16 @@
 	- 📂 [[flxutil]]
 		- 📂 camera
 			- 📄 [[PlatformerDolly]]
-		- 📁 [[ecs]] (Click for more)
+		- 📂 [[ecs]]
+			- 📂 components
+				- 📄 [[CallbackAfterTimer]] 
+				- 📄 [[KillAfterAnimation]] 
+				- 📄 [[KillAfterTimer]] 
+				- 📄 [[PlatformerAnimation]] 
+				- 📄 [[PlatformerJumper]] 
+				- 📄 [[PlatformerWalker]]  
+			- 📄 [[Component]]
+			- 📄 [[Entity]]
 		- 📂 editors
 			- 📄 [[OgmoLoader]]
 			- 📄 [[ZomeLoader]]
