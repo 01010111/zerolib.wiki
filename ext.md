@@ -4,6 +4,7 @@
 			- 📄 [[FlxObjectExt]]
 			- 📄 [[FlxPointExt]]
 			- 📄 [[FlxSpriteExt]]
+			- 📄 [[FlxTilemapExt]]
 		- 📄 [[ArrayExt]]
 		- 📄 [[FloatExt]]
 		- 📄 [[StringExt]]
