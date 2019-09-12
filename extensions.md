@@ -1,12 +1,6 @@
 - 📂 [zero](Home)
-	- 📂 [[ext]]
-		- 📂 flx
-			- 📄 [[FlxObjectExt]]
-			- 📄 [[FlxPointExt]]
-			- 📄 [[FlxSpriteExt]]
-			- 📄 [[FlxTilemapExt]]
+	- 📂 [[extensions]]
 		- 📄 [[ArrayExt]]
 		- 📄 [[FloatExt]]
 		- 📄 [[StringExt]]
-	- 📁 [[flxutil]]
-	- 📁 [[util]]
+	- 📁 [[utilities]]
