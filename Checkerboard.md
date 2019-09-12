@@ -1,1 +1,0 @@
-Create a checkerboard sprite with width, height, colors, tile width, and tile height!
