@@ -1,5 +1,5 @@
-- 📂 [zero](Home)
-	- 📂 [[extensions]]
+- 📂 [[zero]]
+	- 📂 [extensions](zero)
 		- 📄 [[ArrayExt]]
 		- 📄 [[FloatExt]]
 		- 📄 [[StringExt]]
