@@ -1,4 +1,3 @@
 - 📂 [zero](Home)
-	- 📁 [[ext]]
-	- 📁 [[flxutil]]
-	- 📁 [[util]]
+	- 📁 [[extensions]]
+	- 📁 [[utilities]]
