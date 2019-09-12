@@ -1,6 +1,6 @@
 - 📂 [zero](Home)
 	- 📁 [[extensions]]
-	- 📂 [[utilities]]
+	- 📂 [utilities](zero)
 		- 📄 [[Color]]
 		- 📄 [[ECS]]
 		- 📄 [[IntPoint]]
