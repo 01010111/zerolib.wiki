@@ -1,3 +1,3 @@
-- 📂 [zero](Home)
+- 📂 [[zero]]
 	- 📁 [[extensions]]
 	- 📁 [[utilities]]
