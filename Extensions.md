@@ -7,7 +7,7 @@ The `zero.ext` library can be used in two ways:
 Step One: import
 
 ```haxe
-import zero.math.FloatExt;
+import zero.extensions.FloatExt;
 ```
 
 Step Two: use the functions!
@@ -25,7 +25,7 @@ Haxe has a cool feature called [Extensions](https://haxe.org/manual/lf-static-ex
 Step One: import? NO! We'll be *USING* these classes!
 
 ```haxe
-using zero.math.FloatExt;
+using zero.extensions.FloatExt;
 ```
 
 Step Two: use the functions!
@@ -57,17 +57,3 @@ var degree = radian.rad_to_deg().get_relative_degree();
 ```
 
 I think that looks *way* better!
-
-## Usage - Part 2 - Which classes to use:
-
-The names of the classes in this library describe the Types or Classes that are augmented by it as an extension, not the returned values of the functions.
-
-For instance:
-
-`FloatExt.vector_from_angle()`
-
-returns a Vector, even though it's in the FloatExt class.
-
-`FlxPointExt.vector_length()`
-
-returns a Float, even though it's in the FlxPointExt class.
