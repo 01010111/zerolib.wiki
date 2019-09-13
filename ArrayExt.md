@@ -34,7 +34,22 @@ Generate a heatmap from a 2D Array:
 ```
 Use A* to find a path through a 2D Array:
 ```haxe
-
+var path = [
+	[1, 1, 1, 1, 1, 1, 1, 1],
+	[1, 0, 0, 0, 0, 0, 0, 1],
+	[1, 1, 1, 1, 1, 0, 0, 1],
+	[1, 0, 0, 0, 0, 0, 0, 1],
+	[1, 0, 1, 1, 1, 1, 1, 1],
+	[1, 0, 1, 0, 0, 0, 0, 1],
+	[1, 0, 0, 0, 1, 0, 0, 1],
+	[1, 1, 1, 1, 1, 1, 1, 1]
+].a_star({
+	start: { x: 1, y: 1 },
+	end: { x: 6, y: 6 },
+	passable: [0],
+	diagonal: false
+});
+trace(path);
 ```
 Output:
 ```
