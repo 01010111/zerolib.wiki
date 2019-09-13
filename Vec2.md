@@ -22,4 +22,7 @@ trace(v1); // x: -1 | y: 0 | length: 1 | angle: 180
 v1 += v2; // operations with other Vec2s!
 trace(v1); // x: 2 | y: 4 | length: 4.47213595499958 | angle: 63.4349488229220242
 
+// Recycle when done!
+v1.put();
+v2.put();
 ```
