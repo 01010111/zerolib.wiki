@@ -1,4 +1,4 @@
-A Vector2 abstract of Array<Float>!
+A Vector2 abstract of `Array<Float>`!
 
 Usage:
 ```haxe
