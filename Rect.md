@@ -1,4 +1,4 @@
-A Rectangle abstract of `Array<Float>`
+A Rectangle abstract of [[Vec4]]
 
 Usage:
 ```haxe
