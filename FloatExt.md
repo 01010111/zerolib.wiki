@@ -114,5 +114,5 @@ Get a vector from an angle and speed:
 ```haxe
 var angle = 180;
 var speed = 100;
-sprite.velocity.copyFrom(angle.vector_from_angle(speed));
+var velocity:Vec2 = angle.vector_from_angle(speed);
 ```
